@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedido de Pizza</title>
+    <style>
+        h1 {
+    text-align: center;
+    }
+    body {
+        background-color: beige;
+    }
+    div {
+        margin-top: 20px;
+        margin-left: 100px;
+        margin-right: 100px;
+        border-radius: 6%;
+        background-color: blanchedalmond;
+        padding: 5%;
+        padding-top: 1%;
+    }
+
+    button {
+        background-color: orangered;
+        color: white;
+    }
+    </style>
+</head>
+<body>
+    <div>
+    <h1>Pedido de Pizza</h1>
+    <label>Nome do Cliente:</label> <br>
+    <input type="text" 
+           name="nome" 
+           placeholder="Ex: João Silva"> 
+    <br>
+    <br>
+    <label>Telefone:</label> <br>
+    <input type="tel" 
+           name="telefone" 
+           placeholder="Ex: (048) 99876-5432">
+    <br>
+    <br>
+    <label>Endereço:</label> <br>
+    <textarea name="endereco" 
+              cols="30" 
+              rows="10" 
+              placeholder="Ex: Rua, Número, Bairro, Cidade">
+            </textarea>
+    <br>
+    <br>
+    <label>Tamanho da Pizza: </label> <br>
+    <input type="radio"
+           name="tamanho"
+           value="pequena"
+           required> Pequena <br>
+    <input type="radio"
+           name="tamanho"
+           value="media"
+           required> Média <br>
+    <input type="radio"
+           name="tamanho"
+           value="Grande"
+           required> Grande <br>
+    <br>
+    <br>
+    <label>Sabores</label> <br>
+    <input type="checkbox" name="mussarela" required> Mussarela <br>
+    <input type="checkbox" name="Calabresa" required> Calabresa <br>
+    <input type="checkbox" name="Portuguesa" required> Portuguesa <br>
+    <input type="checkbox" name="Frango com Catupiry" required> Frango com Catupiry 
+    <br>
+    <br>
+    <label>Borda</label> <br>
+    <select name="borda">
+        <option value="selecione">Selecione</option>
+        <option value="sem recheio">Sem recheio</option>
+        <option value="catupiry">Catupiry</option>
+        <option value="cheddar">Cheddar</option>
+        <option value="chocolate">Chocolate</option>
+    </select>
+    <br>
+    <br>
+    <label>Observações</label> <br>
+    <textarea name="obs" cols="50" rows="10" placeholder="Ex: Sem cebola, borda extra recheada..."></textarea> <br>
+    <br>
+
+    <button>Cadastrar</button>
+    </div>
+</body>
+</html>
